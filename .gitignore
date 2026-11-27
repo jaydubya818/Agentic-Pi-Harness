@@ -14,3 +14,8 @@ vitest.config.ts.timestamp-*.mjs
 # Personal context graph — real seed contains PII; never commit.
 context-graph/seed.json
 context-graph/seed.*.local.json
+
+# Added by daily-repo-improvement
+.env
+build/
+npm-debug.log*
